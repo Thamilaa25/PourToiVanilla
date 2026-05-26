@@ -64,19 +64,21 @@ function App() {
   };
 
   const photos = [
-    { src: '/gallery-1.jpg', alt: 'Nos moments café', rotate: '-rotate-2' },
-    { src: '/gallery-2.jpg', alt: 'Nos selfies délirants', rotate: 'rotate-3' },
-    { src: '/gallery-5.jpg', alt: 'Nos soirées dansantes', rotate: '-rotate-1' },
-    { src: '/gallery-3.jpg', alt: 'Ton gâteau d\'anniversaire', rotate: 'rotate-2' },
-    { src: '/gallery-4.jpg', alt: 'Nos soirées inoubliables', rotate: '-rotate-3' },
-    { src: '/gallery-6.jpg', alt: 'Plein de cadeaux', rotate: 'rotate-1' },
+    { src: '/meandyou.jpg', alt: 'moi et toi bébé ❤️', rotate: '-rotate-2' },
+    { src: '/zelatiii.jpg', alt: 'Zelatiii ❤️', rotate: 'rotate-3' },
+    { src: '/oupsss.jpg', alt: 'oupssii 😂', rotate: '-rotate-1' },
+    { src: '/tjrs.jpg', alt: 'dagi ne3ya 😂', rotate: 'rotate-2' },
+    { src: '/nechvahhh.jpg', alt: 'cuteeee❤️', rotate: '-rotate-3' },
+    { src: '/love.jpg', alt: 'loovee you', rotate: 'rotate-1' },
+     { src: '/date.jpg', alt: 'nos datess', rotate: 'rotate-1' },
+      { src: '/daily.jpg', alt: ' t tjrs belle ', rotate: 'rotate-1' },
   ];
 
   const reasons = [
     "Tu sais toujours comment me faire rire",
     "Tu es toujours là pour m'écouter",
-    "Nos délires que nous seules comprenons",
-    "Tu es la meilleure partenaire de shopping",
+    "zin im ",
+    "thimchachin im meqrith",
     "Tu as un cœur en or"
   ];
 
@@ -237,7 +239,7 @@ function App() {
                 <h1 className="text-5xl md:text-7xl lg:text-8xl font-serif font-bold text-white mb-6 drop-shadow-xl">
                   Joyeux Anniversaire
                   <br />
-                  <span className="text-rose-300 italic text-4xl md:text-6xl mt-4 block">Ma Belle</span>
+                  <span className="text-rose-300 italic text-4xl md:text-6xl mt-4 block">Vanilatyy</span>
                 </h1>
                 <p className="text-xl md:text-2xl text-rose-100 font-light max-w-2xl mx-auto mb-12">
                   À ma meilleure amie, ma confidente, ma complice de toujours.
@@ -341,15 +343,17 @@ function App() {
                           Je repense à tous nos fous rires, nos soirées à refaire le monde, nos petits secrets et nos grandes aventures. Tu es la sœur que j'ai choisie, et je suis tellement reconnaissante de t'avoir dans ma vie.
                         </p>
                         <p>
-                          Je te souhaite une année remplie de bonheur, de réussite, de rires et de moments inoubliables (avec moi, bien sûr !). Ne change jamais, tu es parfaite comme tu es.
+                          Je te souhaite une année remplie de bonheur, de réussite, de rires et de moments inoubliables. Ne change jamais, tu es parfaite comme tu es.
                         </p>
+                        <p>Sermgham Ayen yelhan prsk ulim yelha , Inchalah attewdhadh akk anda thevghidh</p>
+                        <p>Mon amie nchlah attefadh argaz l3ali akmisfrhannn s thebouchthis themqratttttt attas atats n yidhriman bien sur .</p>
                         <p className="font-medium">
-                          Profite bien de ta journée, on va fêter ça comme il se doit ! 🥂
+                          Profite bien de ta journée  ! 🥂 et saha aidek ma Vanilla
                         </p>
                         
                         <div className="pt-8 flex justify-end items-center gap-4">
                           <div className="text-right">
-                            <p className="font-bold text-xl text-rose-800">Ta bestie qui t'adore</p>
+                            <p className="font-bold text-xl text-rose-800">Habibatokii qui t'adore</p>
                             <p className="text-rose-400 text-sm">Pour toujours ❤️</p>
                           </div>
                         </div>
